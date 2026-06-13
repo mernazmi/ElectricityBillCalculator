@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/light_blue">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="About This App"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/dark_blue"
+            android:gravity="center"
+            android:layout_marginBottom="15dp" />
+
+        <ImageView
+            android:id="@+id/imageStudent"
+            android:layout_width="160dp"
+            android:layout_height="160dp"
+            android:src="@drawable/student_photo"
+            android:scaleType="centerCrop"
+            android:layout_gravity="center"
+            android:layout_marginBottom="15dp" />
+
+        <TextView
+            android:id="@+id/textStudentInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Full Name: Ameer Nazmi Bin Abdul Nasir\nStudent ID: 2024905147\nCourse: ICT602 Mobile Technology and Development"
+            android:textSize="16sp"
+            android:layout_marginBottom="15dp" />
+
+        <TextView
+            android:id="@+id/textAppDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Application Description:\nThis mobile application is developed to estimate monthly electricity bills based on electricity unit used, month, and rebate percentage. The result is stored in a local SQLite database."
+            android:textSize="16sp"
+            android:layout_marginBottom="15dp" />
+
+        <TextView
+            android:id="@+id/textInstruction"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="How to Use:\n1. Select the month.\n2. Enter electricity unit from 1 to 1000 kWh.\n3. Choose rebate percentage from 0% to 5%.\n4. Tap Calculate to view total charges and final cost.\n5. Tap Save Record to store the result.\n6. Tap View Saved Records to see all records.\n7. Tap a record to view, edit, or delete it."
+            android:textSize="16sp"
+            android:layout_marginBottom="15dp" />
+
+        <TextView
+            android:id="@+id/textWebsite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Application Website: https://github.com/mernazmi/ElectricityBillCalculator"
+            android:textSize="16sp"
+            android:textColor="@color/dark_blue"
+            android:textStyle="bold"
+            android:layout_marginBottom="15dp" />
+
+        <TextView
+            android:id="@+id/textCopyright"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="© 2026 Ameer Nazmi. All rights reserved."
+            android:textSize="16sp"
+            android:layout_marginBottom="20dp" />
+
+        <Button
+            android:id="@+id/buttonBackAbout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Back" />
+
+    </LinearLayout>
+
+</ScrollView>
